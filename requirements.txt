@@ -1,0 +1,11 @@
+polars
+transformers
+torch
+accelerate
+sentencepiece
+pyarrow
+fastparquet
+tqdm
+numpy
+pandas
+scikit-learn
