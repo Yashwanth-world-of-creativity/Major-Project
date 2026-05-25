@@ -14,8 +14,8 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 PRODUCTS_PATH = (
     BASE_DIR
     / "data"
-    / "processed"
-    / "products.parquet"
+    / "testData"
+    / "smallProducts.parquet"
 )
 
 INDEX_DIR = BASE_DIR / "indexes"

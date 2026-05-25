@@ -9,26 +9,57 @@ import time
 start_time = time.time()
 
 # =========================================================
+# CONFIG
+# =========================================================
+
+TEST_PRODUCT_COUNT = 100
+
+# Change this anytime:
+# 1000
+# 5000
+# 10000
+
+# =========================================================
 # PATH SETUP
 # =========================================================
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-PRODUCTS_PATH = BASE_DIR / "data" / "processed" / "products.parquet"
+PRODUCTS_PATH = (
+    BASE_DIR
+    / "data"
+    / "processed"
+    / "products.parquet"
+)
 
-REVIEWS_PATH = BASE_DIR / "data" / "processed" / "dumbReviews.parquet"
+REVIEWS_PATH = (
+    BASE_DIR
+    / "data"
+    / "processed"
+    / "dumbReviews2.parquet"
+)
 
-TEST_DATA_DIR = BASE_DIR / "data" / "testData"
+TEST_DATA_DIR = (
+    BASE_DIR
+    / "data"
+    / "testData"
+)
 
-SMALL_PRODUCTS_PATH = TEST_DATA_DIR / "smallProducts.parquet"
+SMALL_PRODUCTS_PATH = (
+    TEST_DATA_DIR
+    / "smallProducts.parquet"
+)
 
-SMALL_REVIEWS_PATH = TEST_DATA_DIR / "smallDumbReviews.parquet"
+SMALL_REVIEWS_PATH = (
+    TEST_DATA_DIR
+    / "smallDumbReviews2.parquet"
+)
 
 # Create folder if missing
 TEST_DATA_DIR.mkdir(parents=True, exist_ok=True)
 
 # =========================================================
-# STEP 1 — LOAD SMALL PRODUCT SAMPLE
+# STEP 1 — RANDOM PRODUCT SAMPLE
 # =========================================================
 
 print("\n========================================")
@@ -37,14 +68,18 @@ print("========================================\n")
 
 products_df = pl.read_parquet(PRODUCTS_PATH)
 
-small_products = products_df.head(500)
+small_products = products_df.sample(
+    n=TEST_PRODUCT_COUNT,
+    shuffle=True,
+    seed=42
+)
 
 small_products.write_parquet(SMALL_PRODUCTS_PATH)
 
-print(f"Saved 500 products")
+print(f"Saved {TEST_PRODUCT_COUNT:,} products")
 
 # =========================================================
-# STEP 2 — EXTRACT VALID PRODUCT IDS
+# STEP 2 — EXTRACT PRODUCT IDS
 # =========================================================
 
 print("\n========================================")
@@ -53,7 +88,7 @@ print("========================================\n")
 
 valid_ids = small_products.select("parent_asin")
 
-print(f"Found {valid_ids.height} valid product IDs")
+print(f"Found {valid_ids.height:,} valid product IDs")
 
 # =========================================================
 # STEP 3 — FILTER MATCHING REVIEWS
@@ -71,7 +106,7 @@ small_reviews = reviews_df.join(
     how="inner"
 )
 
-# Save directly
+# Save efficiently
 small_reviews.sink_parquet(SMALL_REVIEWS_PATH)
 
 print("Matching reviews extracted successfully")
@@ -88,9 +123,19 @@ products_check = pl.scan_parquet(SMALL_PRODUCTS_PATH)
 
 reviews_check = pl.scan_parquet(SMALL_REVIEWS_PATH)
 
-product_count = products_check.select(pl.len()).collect().item()
+product_count = (
+    products_check
+    .select(pl.len())
+    .collect()
+    .item()
+)
 
-review_count = reviews_check.select(pl.len()).collect().item()
+review_count = (
+    reviews_check
+    .select(pl.len())
+    .collect()
+    .item()
+)
 
 end_time = time.time()
 
