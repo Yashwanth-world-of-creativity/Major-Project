@@ -33,25 +33,20 @@ def home():
 # SEARCH ENDPOINT
 # =========================================================
 
+# Modify the /search endpoint to include all stats
 @app.route("/search", methods=["POST"])
 def search():
-
     try:
-
         data = request.get_json()
-
         query = data.get("query")
 
         if not query:
-
             return jsonify({
                 "success": False,
                 "message": "Query is required"
             }), 400
 
-        recommendations = generate_recommendations(
-            query=query
-        )
+        recommendations = generate_recommendations(query=query)
 
         return jsonify({
             "success": True,
@@ -61,7 +56,6 @@ def search():
         })
 
     except Exception as e:
-
         return jsonify({
             "success": False,
             "error": str(e)
