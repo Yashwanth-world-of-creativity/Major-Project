@@ -1,0 +1,386 @@
+[
+    {
+        "query": "iphone 14 pro max 256gb",
+        "expected_keywords": ["iphone"]
+    },
+
+    {
+        "query": "samsng galaxy s23 ultra",
+        "expected_keywords": ["samsung", "galaxy"]
+    },
+
+    {
+        "query": "oneplus nord ce 3",
+        "expected_keywords": ["oneplus", "nord"]
+    },
+
+    {
+        "query": "realme gaming phone under 30000",
+        "expected_keywords": ["realme"]
+    },
+
+    {
+        "query": "wireless earbuds noise cancelling",
+        "expected_keywords": ["earbuds"]
+    },
+
+    {
+        "query": "sony wh1000xm4 wireless headphones",
+        "expected_keywords": ["sony", "wh-1000xm4"]
+    },
+
+    {
+        "query": "boat bluetooth headphones black",
+        "expected_keywords": ["boat"]
+    },
+
+    {
+        "query": "gaming headset with mic rgb",
+        "expected_keywords": ["headset"]
+    },
+
+    {
+        "query": "logitech g pro wireless mouse",
+        "expected_keywords": ["logitech", "g pro"]
+    },
+
+    {
+        "query": "wireless mouse for office laptop",
+        "expected_keywords": ["mouse"]
+    },
+
+    {
+        "query": "mechanical keyboard red switch",
+        "expected_keywords": ["keyboard"]
+    },
+
+    {
+        "query": "rgb gaming keyboard tkl",
+        "expected_keywords": ["keyboard"]
+    },
+
+    {
+        "query": "hp victus gaming laptop",
+        "expected_keywords": ["victus"]
+    },
+
+    {
+        "query": "lenovo legion gaming laptop",
+        "expected_keywords": ["legion"]
+    },
+
+    {
+        "query": "asus rog strix rtx laptop",
+        "expected_keywords": ["rog", "strix"]
+    },
+
+    {
+        "query": "macbook air m2 512gb",
+        "expected_keywords": ["macbook"]
+    },
+
+    {
+        "query": "dell inspiron i5 laptop",
+        "expected_keywords": ["inspiron"]
+    },
+
+    {
+        "query": "ryzen 7 gaming pc",
+        "expected_keywords": ["ryzen"]
+    },
+
+    {
+        "query": "rtx 4060 gaming desktop",
+        "expected_keywords": ["rtx", "4060"]
+    },
+
+    {
+        "query": "gaming monitor 144hz ips",
+        "expected_keywords": ["monitor"]
+    },
+
+    {
+        "query": "ultrawide curved monitor",
+        "expected_keywords": ["monitor"]
+    },
+
+    {
+        "query": "4k smart tv samsung",
+        "expected_keywords": ["tv", "samsung"]
+    },
+
+    {
+        "query": "sony bravia android tv",
+        "expected_keywords": ["sony", "bravia"]
+    },
+
+    {
+        "query": "lg oled smart television",
+        "expected_keywords": ["lg", "oled"]
+    },
+
+    {
+        "query": "smart tv under 50000",
+        "expected_keywords": ["tv"]
+    },
+
+    {
+        "query": "double door fridge lg",
+        "expected_keywords": ["fridge", "lg"]
+    },
+
+    {
+        "query": "samsung inverter refrigerator",
+        "expected_keywords": ["samsung", "refrigerator"]
+    },
+
+    {
+        "query": "washing machine front load",
+        "expected_keywords": ["washing"]
+    },
+
+    {
+        "query": "fully automatic washing machine",
+        "expected_keywords": ["washing"]
+    },
+
+    {
+        "query": "air fryer philips digital",
+        "expected_keywords": ["philips", "air fryer"]
+    },
+
+    {
+        "query": "mixer grinder for kitchen",
+        "expected_keywords": ["mixer"]
+    },
+
+    {
+        "query": "prestige induction stove",
+        "expected_keywords": ["prestige"]
+    },
+
+    {
+        "query": "microwave oven convection",
+        "expected_keywords": ["microwave"]
+    },
+
+    {
+        "query": "dyson cordless vacuum cleaner",
+        "expected_keywords": ["dyson", "vacuum"]
+    },
+
+    {
+        "query": "robot vacuum cleaner smart",
+        "expected_keywords": ["vacuum"]
+    },
+
+    {
+        "query": "trimmer for men waterproof",
+        "expected_keywords": ["trimmer"]
+    },
+
+    {
+        "query": "philips beard trimmer",
+        "expected_keywords": ["philips", "trimmer"]
+    },
+
+    {
+        "query": "hair dryer ionic professional",
+        "expected_keywords": ["dryer"]
+    },
+
+    {
+        "query": "straightener for curly hair",
+        "expected_keywords": ["straightener"]
+    },
+
+    {
+        "query": "canon dslr camera",
+        "expected_keywords": ["canon", "camera"]
+    },
+
+    {
+        "query": "sony mirrorless camera 4k",
+        "expected_keywords": ["sony", "camera"]
+    },
+
+    {
+        "query": "gopro action camera waterproof",
+        "expected_keywords": ["gopro"]
+    },
+
+    {
+        "query": "webcam for streaming",
+        "expected_keywords": ["webcam"]
+    },
+
+    {
+        "query": "usb condenser microphone",
+        "expected_keywords": ["microphone"]
+    },
+
+    {
+        "query": "bluetooth speaker waterproof",
+        "expected_keywords": ["speaker"]
+    },
+
+    {
+        "query": "jbl portable speaker bass",
+        "expected_keywords": ["jbl", "speaker"]
+    },
+
+    {
+        "query": "home theatre dolby atmos",
+        "expected_keywords": ["theatre", "dolby"]
+    },
+
+    {
+        "query": "soundbar for smart tv",
+        "expected_keywords": ["soundbar"]
+    },
+
+    {
+        "query": "apple watch series 9",
+        "expected_keywords": ["watch"]
+    },
+
+    {
+        "query": "samsung galaxy watch",
+        "expected_keywords": ["watch", "samsung"]
+    },
+
+    {
+        "query": "fitness band heart rate",
+        "expected_keywords": ["fitness"]
+    },
+
+    {
+        "query": "ipad air 5th generation",
+        "expected_keywords": ["ipad"]
+    },
+
+    {
+        "query": "android tablet for students",
+        "expected_keywords": ["tablet"]
+    },
+
+    {
+        "query": "drawing tablet wacom",
+        "expected_keywords": ["wacom"]
+    },
+
+    {
+        "query": "wifi router dual band",
+        "expected_keywords": ["router"]
+    },
+
+    {
+        "query": "gaming router low latency",
+        "expected_keywords": ["router"]
+    },
+
+    {
+        "query": "portable ssd 1tb",
+        "expected_keywords": ["ssd"]
+    },
+
+    {
+        "query": "external hard disk 2tb",
+        "expected_keywords": ["hard disk"]
+    },
+
+    {
+        "query": "sandisk pendrive usb 3",
+        "expected_keywords": ["sandisk"]
+    },
+
+    {
+        "query": "graphics card rtx 4070",
+        "expected_keywords": ["rtx", "4070"]
+    },
+
+    {
+        "query": "nvidia gpu for ai",
+        "expected_keywords": ["nvidia", "gpu"]
+    },
+
+    {
+        "query": "intel i7 processor",
+        "expected_keywords": ["intel", "processor"]
+    },
+
+    {
+        "query": "ryzen 9 cpu gaming",
+        "expected_keywords": ["ryzen", "cpu"]
+    },
+
+    {
+        "query": "motherboard for ryzen 5",
+        "expected_keywords": ["motherboard"]
+    },
+
+    {
+        "query": "corsair rgb ram 16gb",
+        "expected_keywords": ["corsair", "ram"]
+    },
+
+    {
+        "query": "power supply 750w gold",
+        "expected_keywords": ["power supply"]
+    },
+
+    {
+        "query": "cpu liquid cooler rgb",
+        "expected_keywords": ["cooler"]
+    },
+
+    {
+        "query": "gaming chair ergonomic",
+        "expected_keywords": ["chair"]
+    },
+
+    {
+        "query": "office chair mesh back",
+        "expected_keywords": ["chair"]
+    },
+
+    {
+        "query": "electric kettle steel",
+        "expected_keywords": ["kettle"]
+    },
+
+    {
+        "query": "smartphone charger fast charging",
+        "expected_keywords": ["charger"]
+    },
+
+    {
+        "query": "iphone charger type c",
+        "expected_keywords": ["iphone", "charger"]
+    },
+
+    {
+        "query": "usb c hub for macbook",
+        "expected_keywords": ["hub", "macbook"]
+    },
+
+    {
+        "query": "laptop cooling pad rgb",
+        "expected_keywords": ["cooling pad"]
+    },
+
+    {
+        "query": "projector for home theatre",
+        "expected_keywords": ["projector"]
+    },
+
+    {
+        "query": "smart bulb wifi alexa",
+        "expected_keywords": ["bulb"]
+    },
+
+    {
+        "query": "security camera wifi outdoor",
+        "expected_keywords": ["camera"]
+    }
+]
