@@ -1,24 +1,146 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Reimagine Test</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Sight - Search Reimagined</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <!-- Landing Page -->
+    <div id="landingPage" class="landing-page">
+        <div class="landing-container">
+            <div class="logo-section">
+                <div class="logo-circle">
+                    <div class="logo-icon">◎</div>
+                </div>
+                <h1 class="brand-title">AI SIGHT</h1>
+            </div>
 
-    <h1>Reimagine Search</h1>
+            <div class="search-section">
+                <div class="search-input-wrapper">
+                    <input 
+                        id="searchInput" 
+                        type="text" 
+                        class="search-input" 
+                        placeholder="Ask me anything"
+                    >
+                    <button id="searchBtn" class="search-icon-btn">🔍</button>
+                </div>
+            </div>
 
-    <input
-        id="query"
-        placeholder="Search products..."
-    >
+            <div class="cta-section">
+                <button class="get-extension-btn">Get Browser Extension</button>
+            </div>
 
-    <button onclick="searchProducts()">
-        Search
-    </button>
+            <div class="footer-links">
+                <a href="#" class="footer-link">Browser extension</a>
+                <a href="#" class="footer-link">How we get results</a>
+                <a href="#" class="footer-link">AI Sight Search API</a>
+                <a href="#" class="footer-link">Terms & Conditions</a>
+                <a href="#" class="footer-link">Privacy Policy</a>
+            </div>
+        </div>
+    </div>
 
-    <div id="results"></div>
+    <!-- Results Page -->
+    <div id="resultsPage" class="results-page hidden">
+        <div class="results-header">
+            <div class="header-top">
+                <h2 class="results-title">TrendSetters</h2>
+                <div class="header-buttons">
+                    <button class="btn-tab active">Dashboard</button>
+                    <button class="btn-tab">Profile</button>
+                    <button class="btn-upgrade">Upgrade</button>
+                </div>
+            </div>
+
+            <div class="search-bar-section">
+                <div class="search-bar-wrapper">
+                    <input 
+                        id="searchInputResults" 
+                        type="text" 
+                        class="search-bar" 
+                        placeholder="Search trends"
+                    >
+                </div>
+
+                <div class="filter-chips">
+                    <button class="chip active">Top between USA and China</button>
+                    <button class="chip">Earthquake</button>
+                    <button class="chip">Local time Year</button>
+                    <button class="chip-add">+</button>
+                </div>
+            </div>
+
+            <div class="results-options">
+                <button class="faq-btn">❓FAQ</button>
+                <button class="preferences-btn">⚙️ Preferences</button>
+            </div>
+        </div>
+
+        <div class="results-container">
+            <h3 class="results-subheading">Personalized Results</h3>
+            <div id="resultsList" class="results-list">
+                <!-- Results will be populated here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Detail Modal -->
+    <div id="productModal" class="product-modal hidden">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-body">
+                <div class="product-images-section">
+                    <button class="carousel-btn carousel-btn-left">←</button>
+                    <div class="product-image-placeholder">
+                        <span>🏷️</span>
+                    </div>
+                    <button class="carousel-btn carousel-btn-right">→</button>
+                </div>
+
+                <div class="product-details-section">
+                    <div class="product-stats">
+                        <div class="stat-box">
+                            <label class="stat-label">Rating</label>
+                            <div class="stat-value" id="modalRating">0.0</div>
+                        </div>
+                        <div class="stat-box">
+                            <label class="stat-label">Sentiment</label>
+                            <div class="stat-value" id="modalSentiment">0.0</div>
+                        </div>
+                        <div class="stat-box">
+                            <label class="stat-label">Popularity</label>
+                            <div class="stat-value" id="modalPopularity">0.0</div>
+                        </div>
+                        <div class="stat-box">
+                            <label class="stat-label">Helpful Votes</label>
+                            <div class="stat-value" id="modalHelpful">0.0</div>
+                        </div>
+                        <div class="stat-box">
+                            <label class="stat-label">Verified</label>
+                            <div class="stat-value" id="modalVerified">0.0</div>
+                        </div>
+                        <div class="stat-box">
+                            <label class="stat-label">Negative</label>
+                            <div class="stat-value" id="modalNegative">0.0</div>
+                        </div>
+                    </div>
+
+                    <div class="product-info-box">
+                        <h3 class="product-title" id="modalTitle">Product Title</h3>
+                        <p class="product-description" id="modalDescription">Product description goes here</p>
+                        <div class="product-score">
+                            <span class="score-label">Hybrid Score:</span>
+                            <span class="score-value" id="modalScore">0.0</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <script src="script.js"></script>
-
 </body>
 </html>
