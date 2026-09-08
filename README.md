@@ -467,7 +467,7 @@ The goal is building a recommendation intelligence system that can realistically
 
 # Author
 
-Ashutosh Kumar  
+Yashwanth M
 ECE Student | Robotics & AI Enthusiast | Full-Stack + ML Builder
 
 Focus Areas:
