@@ -9,3 +9,7 @@ tqdm
 numpy
 pandas
 scikit-learn
+flask
+flask-cors
+rank_bm25
+rapidfuzz
