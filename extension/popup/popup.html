@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Suggestions AI</title>
+  <link rel="stylesheet" href="popup.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="extension-container">
+    <!-- Header -->
+    <header class="app-header">
+      <div class="brand">
+        <div class="logo-icon">🤖</div>
+        <div class="brand-text">
+          <h1>Smart Suggestions</h1>
+          <span class="sub-badge">AI RECOMMENDATION ENGINE</span>
+        </div>
+      </div>
+      <div class="status-indicator" id="statusIndicator" title="Backend Status: Online">
+        <span class="status-dot"></span>
+        <span class="status-text">Online</span>
+      </div>
+    </header>
+
+    <!-- Context & Search Bar -->
+    <section class="context-section">
+      <div class="context-card" id="contextCard">
+        <div class="context-label">
+          <span class="pulse-dot"></span> BASED ON CURRENT PAGE
+        </div>
+        <div class="context-title" id="pageTitleText">Analyzing webpage...</div>
+      </div>
+
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Ask AI or refine search query..." />
+        <button id="searchBtn" aria-label="Search">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- UI State Views -->
+    <main class="content-area">
+      <!-- Loading State -->
+      <div id="loadingState" class="state-view">
+        <div class="spinner-container">
+          <div class="glow-spinner"></div>
+        </div>
+        <p class="loading-text">Analyzing page semantics & ranking recommendations...</p>
+      </div>
+
+      <!-- Success / Results View -->
+      <div id="resultsState" class="state-view hidden">
+        <!-- Top Featured Recommendation -->
+        <div class="featured-card" id="featuredCard">
+          <div class="card-header-badge">
+            <span class="best-match-tag">🔥 TOP RECOMMENDATION</span>
+            <span class="match-pill" id="featuredMatch">95% Match</span>
+          </div>
+
+          <h2 class="featured-title" id="featuredTitle">Product Title Here</h2>
+
+          <div class="metrics-row">
+            <span class="rating-badge" id="featuredRating">★ 4.8</span>
+            <span class="sentiment-badge" id="featuredSentiment">Positive Sentiment</span>
+            <span class="store-badge" id="featuredStore">Store Name</span>
+          </div>
+
+          <div class="reason-box">
+            <div class="reason-header">💡 Why recommended?</div>
+            <p class="reason-text" id="featuredReason">High semantic similarity and positive review sentiment.</p>
+          </div>
+
+          <div class="action-row">
+            <a href="#" target="_blank" class="btn-primary" id="featuredCta">
+              Open Product ↗
+            </a>
+            <div class="feedback-actions">
+              <button class="feedback-btn" id="thumbsUpBtn" title="Helpful suggestion">👍</button>
+              <button class="feedback-btn" id="thumbsDownBtn" title="Not helpful">👎</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Alternatives Section -->
+        <div class="alternatives-section">
+          <h3 class="section-title">Better Alternatives</h3>
+          <div class="alternatives-list" id="alternativesList">
+            <!-- Dynamic alternative items inserted here -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Empty State -->
+      <div id="emptyState" class="state-view hidden">
+        <div class="empty-icon">🔍</div>
+        <h4>No Matches Found</h4>
+        <p>We couldn't find strong product recommendations for this query.</p>
+      </div>
+
+      <!-- Unsupported Page State -->
+      <div id="unsupportedState" class="state-view hidden">
+        <div class="empty-icon">🌐</div>
+        <h4>Unsupported Page</h4>
+        <p>Open a product webpage or enter a custom query above to get suggestions.</p>
+      </div>
+
+      <!-- Server Error State -->
+      <div id="errorState" class="state-view hidden">
+        <div class="error-icon">⚠️</div>
+        <h4 id="errorTitle">Service Unavailable</h4>
+        <p id="errorMessage">Unable to connect to the recommendation server at <code>127.0.0.1:8000</code>.</p>
+        <button id="retryBtn" class="btn-secondary">Retry Connection</button>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+      <span>Powered by Reimagine ML Engine</span>
+    </footer>
+  </div>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

@@ -13,3 +13,5 @@ flask
 flask-cors
 rank_bm25
 rapidfuzz
+fastapi
+uvicorn
